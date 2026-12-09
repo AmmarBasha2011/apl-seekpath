@@ -1,20 +1,20 @@
 {
-  "name": "seekpath",
-  "package": "seekpath",
-  "version": "1.0.0",
-  "title": "مكتبة seekpath — مكتبة seekpath للغة APL للغة APL",
-  "description": "مكتبة seekpath للغة APL. كلمات عربية للغة APL تلف حزمة seekpath.",
-  "entry": "seekpath_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "seekpath"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "seekpath"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-seekpath"
+ "name": "seekpath",
+ "package": "seekpath",
+ "version": "1.0.0",
+ "title": "مكتبة seekpath للغة APL",
+ "description": "مكتبة seekpath للغة APL. كلمات عربية للغة APL تلف حزمة seekpath.",
+ "entry": "seekpath_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "seekpath"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "seekpath"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-seekpath"
 }
