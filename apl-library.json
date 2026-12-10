@@ -3,7 +3,7 @@
  "package": "seekpath",
  "version": "1.0.0",
  "title": "مكتبة seekpath للغة APL",
- "description": "مكتبة seekpath للغة APL. كلمات عربية للغة APL تلف حزمة seekpath.",
+ "description": "مسارات النواقل في منطقة بريوان بأسماء عربية: البنية والمسارات.",
  "entry": "seekpath_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
